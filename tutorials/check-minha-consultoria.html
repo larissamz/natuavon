@@ -42,8 +42,8 @@
         <li data-tutorial-slug="aba-ganhe-mais">
           <a href="aba-ganhe-mais.html"><span class="num">01</span> Aba Ganhe Mais <span class="nav-check"></span></a>
         </li>
-        <li data-tutorial-slug="cadastro-plano-b">
-          <a href="cadastro-plano-b.html"><span class="num">02</span> Cadastro Plano B Promo Brinde <span class="nav-check"></span></a>
+        <li data-tutorial-slug="cotas">
+          <a href="cotas.html"><span class="num">02</span> Cotas <span class="nav-check"></span></a>
         </li>
         <li data-tutorial-slug="check-minha-consultoria">
           <a class="is-active" href="check-minha-consultoria.html"><span class="num">03</span> Minha Consultoria <span class="nav-check"></span></a>
@@ -51,8 +51,14 @@
         <li data-tutorial-slug="pdf-revista">
           <a href="pdf-revista.html"><span class="num">04</span> PDF Revista <span class="nav-check"></span></a>
         </li>
+        <li data-tutorial-slug="cadastro-plano-b">
+          <a href="cadastro-plano-b.html"><span class="num">05</span> Plano B Promo Brinde <span class="nav-check"></span></a>
+        </li>
         <li data-tutorial-slug="check-publicacao">
-          <a href="check-publicacao.html"><span class="num">05</span> Publicação de Promo <span class="nav-check"></span></a>
+          <a href="check-publicacao.html"><span class="num">06</span> Publicação de Promoção <span class="nav-check"></span></a>
+        </li>
+        <li data-tutorial-slug="vale-pontos">
+          <a href="vale-pontos.html"><span class="num">07</span> Vale Pontos <span class="nav-check"></span></a>
         </li>
       </ul>
 
@@ -74,15 +80,16 @@
       <header class="tut-header">
         <p class="eyebrow"><a href="../tutoriais.html">Tutoriais</a> / Tutorial 03</p>
         <h1>Minha Consultoria</h1>
-        <p class="lede">Validar se a precificação da revista <strong>Minha Consultoria</strong> está correta em relação ao que a consultora precisa pagar, usando um acesso de teste no sistema.</p>
+        <p class="lede"><strong>Objetivo:</strong> Validar se as promoções e os preços da revista Minha Consultoria (ou Pré-venda) estão de acordo com o Capta, o sistema de pedidos da consultora de beleza.</p>
+        
         <div class="progress">
           <div class="progress__track"><div class="progress__fill" data-progress-fill></div></div>
-          <span class="progress__label" data-progress-label>0 de 3 etapas concluídas</span>
+          <span class="progress__label" data-progress-label>0 de 5 etapas concluídas</span>
         </div>
       </header>
 
       <ol class="steps">
-        <li class="step" data-step-id="1">
+        <li class="step" data-step-id="v2-1">
           <span class="step__num">1</span>
           <div class="step__body">
             <label class="check-label">
@@ -90,13 +97,14 @@
               <span>Antes de começar</span>
             </label>
             <ul>
-              <li>Pegar usuário e senha de teste na planilha encaminhada pelo gestor — pode escolher qualquer um disponível na planilha.</li>
-              <li>Avisar no chat de <strong>CN Testes</strong> que vai usar aquele usuário/senha.</li>
+              <li>Escolha na planilha um usuário e senha de teste disponíveis.</li>
+              <li>Avise no chat <strong>CN Testes</strong> que vai usar esse usuário.</li>
             </ul>
+            <div class="callout"><strong>Atenção:</strong> confira se o CN escolhido não está sendo usado por outra pessoa no momento.</div>
           </div>
         </li>
 
-        <li class="step" data-step-id="2">
+        <li class="step" data-step-id="v2-2">
           <span class="step__num">2</span>
           <div class="step__body">
             <label class="check-label">
@@ -113,25 +121,61 @@
               <dt>Informe o Ciclo</dt><dd>Ciclo a ser feito</dd>
               <dt>Tipo de captação</dt><dd>Pré-venda</dd>
             </dl>
-            <div class="callout callout--teal">
-              Se o nível não aparecer, entrar com outro nível e fazer a validação normalmente.
-            </div>
+            <div class="callout callout--teal">Se o nível Bronze não aparecer durante a validação de algumas promoções, entre com outro nível e valide normalmente.</div>
           </div>
         </li>
 
-        <li class="step" data-step-id="3">
+        <li class="step" data-step-id="v2-3">
           <span class="step__num">3</span>
           <div class="step__body">
             <label class="check-label">
               <input type="checkbox" />
-              <span>Fazer a validação</span>
+              <span>Preparar a planilha de trabalho</span>
             </label>
             <ul>
-              <li>Abrir a revista <strong>Minha Consultoria</strong> e verificar se a precificação está correta em relação ao que a consultora precisa pagar.</li>
+              <li>Abra a planilha de <strong>Output de Implementação</strong> do ciclo.</li>
+              <li>Na coluna <strong>Veículo</strong>, marque apenas <strong>Consultora de Beleza</strong>.</li>
+              <li>Copie os CVs (códigos de venda) para uma nova planilha. Onde a coluna CV estiver em branco, copie o código da coluna <strong>ZEST</strong>.</li>
             </ul>
-            <div class="callout">
-              <strong>Divergência:</strong> quando houver produtos com divergência, enviar para o Maurício.
-            </div>
+            <p>A nova planilha deve ter as colunas:</p>
+            <dl class="fields">
+              <dt>Código</dt><dd>Códigos copiados da planilha de Output.</dd>
+              <dt>Qntd</dt><dd>Quantidade “1” para todos os códigos.</dd>
+            </dl>
+          </div>
+        </li>
+
+        <li class="step" data-step-id="v2-4">
+          <span class="step__num">4</span>
+          <div class="step__body">
+            <label class="check-label">
+              <input type="checkbox" />
+              <span>Validar preços e promoções</span>
+            </label>
+            <ul>
+              <li>No sistema, importe a nova planilha. Ela só pode ser importada em <strong>.xls</strong>.</li>
+              <li>Os produtos vão aparecer no carrinho, mas a validação não é feita nessa página.</li>
+              <li>Role até o final da primeira página e clique no botão indicado.</li>
+              <li>Clique novamente no botão indicado.</li>
+              <li>Clique em <strong>Descartar</strong> até a caixa de resgate fechar.</li>
+              <li>A página de validação vai aparecer.</li>
+              <li>Use <strong>Ctrl + F</strong> para buscar no sistema os códigos que estão na revista.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="step" data-step-id="v2-5">
+          <span class="step__num">5</span>
+          <div class="step__body">
+            <label class="check-label">
+              <input type="checkbox" />
+              <span>Registrar as divergências</span>
+            </label>
+            <p>Se encontrar divergência de preço, descrição etc., crie uma nova planilha com esses produtos e as colunas:</p>
+            <dl class="fields">
+              <dt>CV</dt><dd>Código do produto com divergência.</dd>
+              <dt>Descrição</dt><dd>Descrição do produto.</dd>
+            </dl>
           </div>
         </li>
       </ol>
@@ -139,9 +183,9 @@
       <button class="print-btn" data-print type="button">Imprimir / salvar em PDF</button>
 
       <nav class="tut-footer-nav" aria-label="Navegação entre tutoriais">
-        <a class="prev" href="cadastro-plano-b.html">
+        <a class="prev" href="cotas.html">
           <span class="dir">Anterior</span>
-          <span class="title">← Cadastro Plano B Promo Brinde</span>
+          <span class="title">← Cotas</span>
         </a>
         <a class="next" href="pdf-revista.html">
           <span class="dir">Próximo</span>

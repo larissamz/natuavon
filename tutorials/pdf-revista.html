@@ -42,8 +42,8 @@
         <li data-tutorial-slug="aba-ganhe-mais">
           <a href="aba-ganhe-mais.html"><span class="num">01</span> Aba Ganhe Mais <span class="nav-check"></span></a>
         </li>
-        <li data-tutorial-slug="cadastro-plano-b">
-          <a href="cadastro-plano-b.html"><span class="num">02</span> Cadastro Plano B Promo Brinde <span class="nav-check"></span></a>
+        <li data-tutorial-slug="cotas">
+          <a href="cotas.html"><span class="num">02</span> Cotas <span class="nav-check"></span></a>
         </li>
         <li data-tutorial-slug="check-minha-consultoria">
           <a href="check-minha-consultoria.html"><span class="num">03</span> Minha Consultoria <span class="nav-check"></span></a>
@@ -51,8 +51,14 @@
         <li data-tutorial-slug="pdf-revista">
           <a class="is-active" href="pdf-revista.html"><span class="num">04</span> PDF Revista <span class="nav-check"></span></a>
         </li>
+        <li data-tutorial-slug="cadastro-plano-b">
+          <a href="cadastro-plano-b.html"><span class="num">05</span> Plano B Promo Brinde <span class="nav-check"></span></a>
+        </li>
         <li data-tutorial-slug="check-publicacao">
-          <a href="check-publicacao.html"><span class="num">05</span> Publicação de Promo <span class="nav-check"></span></a>
+          <a href="check-publicacao.html"><span class="num">06</span> Publicação de Promoção <span class="nav-check"></span></a>
+        </li>
+        <li data-tutorial-slug="vale-pontos">
+          <a href="vale-pontos.html"><span class="num">07</span> Vale Pontos <span class="nav-check"></span></a>
         </li>
       </ul>
 
@@ -74,7 +80,8 @@
       <header class="tut-header">
         <p class="eyebrow"><a href="../tutoriais.html">Tutoriais</a> / Tutorial 04</p>
         <h1>PDF Revista</h1>
-        <p class="lede"><strong>Objetivo:</strong> validar se os preços DE/POR e a lógica das promoções da revista (PDF) estão iguais ao que foi cadastrado na planilha de promoções.</p>
+        <p class="lede"><strong>Objetivo:</strong> Validar se os preços DE/POR e a lógica das promoções da revista em PDF são iguais aos cadastrados na planilha de promoções.</p>
+        
         <div class="progress">
           <div class="progress__track"><div class="progress__fill" data-progress-fill></div></div>
           <span class="progress__label" data-progress-label>0 de 6 etapas concluídas</span>
@@ -82,7 +89,7 @@
       </header>
 
       <ol class="steps">
-        <li class="step" data-step-id="1">
+        <li class="step" data-step-id="v2-1">
           <span class="step__num">1</span>
           <div class="step__body">
             <label class="check-label">
@@ -90,32 +97,28 @@
               <span>Preparar a revista e a planilha</span>
             </label>
             <ul>
-              <li>Baixar a revista do ciclo que será feito.</li>
-              <li>Abrir a planilha de promoções da marca, que segue o nome <strong>Promoções [marca] O9_[ano]</strong>. Exemplo: <strong>Promoções Natura O9_2026</strong>.</li>
-              <li>Na planilha, filtrar o <strong>ciclo</strong> (exatamente o mesmo da revista).</li>
-              <li>Se a planilha for da Avon, filtrar também a marca/empresa: <strong>Avon</strong> ou <strong>Casa e Estilo</strong>.</li>
+              <li>Baixe a revista do ciclo que será feito.</li>
+              <li>Abra a planilha de promoções da marca, com o nome <strong>Promoções [marca] O9_[ano]</strong>. Exemplo: Promoções Natura O9_2026.</li>
+              <li>Filtre o <strong>ciclo</strong>, exatamente o mesmo da revista.</li>
+              <li>Na planilha da Avon, filtre também a marca/empresa: <strong>Avon</strong> ou <strong>Casa e Estilo</strong>.</li>
             </ul>
-            <div class="callout">
-              <strong>Ordem das revistas:</strong> Natura → Avon → Casa &amp; Estilo.
-            </div>
-            <div class="callout callout--teal">
-              As planilhas de promo de <strong>Natura</strong> e <strong>Avon</strong> são separadas. Avon e Casa e Estilo estão na mesma planilha de promoções, mas possuem revistas diferentes.
-            </div>
+            <div class="callout"><strong>Ordem das revistas:</strong> Natura → Avon → Casa &amp; Estilo.</div>
+            <div class="callout callout--teal">Natura e Avon têm planilhas separadas. Avon e Casa &amp; Estilo ficam na mesma planilha, mas têm revistas diferentes.</div>
           </div>
         </li>
-        <li class="step" data-step-id="2">
+
+        <li class="step" data-step-id="v2-2">
           <span class="step__num">2</span>
           <div class="step__body">
             <label class="check-label">
               <input type="checkbox" />
-              <span>Identificar os CVs com desconto na revista</span>
+              <span>Identificar os CVs com desconto</span>
             </label>
-            <ul>
-              <li>O que precisa validar? Na revista, identifique os CVs que possuem desconto (<strong>DE ___ POR ___</strong>).</li>
-            </ul>
+            <p>Na revista, encontre os CVs com desconto (<strong>DE ___ POR ___</strong>).</p>
           </div>
         </li>
-        <li class="step" data-step-id="3">
+
+        <li class="step" data-step-id="v2-3">
           <span class="step__num">3</span>
           <div class="step__body">
             <label class="check-label">
@@ -123,52 +126,47 @@
               <span>Localizar o CV na planilha</span>
             </label>
             <ul>
-              <li>Copie o respectivo CV da revista.</li>
-              <li>Use <strong>Ctrl + F</strong> na planilha e cole o CV para encontrá-lo.</li>
+              <li>Copie o CV na revista.</li>
+              <li>Na planilha, use <strong>Ctrl + F</strong> e cole o CV.</li>
             </ul>
           </div>
         </li>
-        <li class="step" data-step-id="4">
+
+        <li class="step" data-step-id="v2-4">
           <span class="step__num">4</span>
           <div class="step__body">
             <label class="check-label">
               <input type="checkbox" />
               <span>Validar os preços DE e POR</span>
             </label>
-            <ul>
-              <li>Verifique se os preços <strong>DE</strong> e <strong>POR</strong> da planilha são os mesmos da revista.</li>
-            </ul>
+            <p>Confira se os preços <strong>DE</strong> e <strong>POR</strong> da planilha são os mesmos da revista.</p>
           </div>
         </li>
-        <li class="step" data-step-id="5">
+
+        <li class="step" data-step-id="v2-5">
           <span class="step__num">5</span>
           <div class="step__body">
             <label class="check-label">
               <input type="checkbox" />
               <span>Validar a lógica da promoção</span>
             </label>
-            <ul>
-              <li>Além dos preços DE e POR, validar a lógica da promoção na coluna <strong>“Descrição da Promoção”</strong>.</li>
-            </ul>
-            <div class="callout">
-              <strong>Exemplo:</strong> se no PDF a revista informa o envio de um brinde, mas a promoção cadastrada na planilha é apenas um desconto (ou vice-versa), há divergência.
-            </div>
+            <p>Compare a revista com a coluna <strong>Descrição da Promoção</strong>.</p>
+            <div class="callout"><strong>Exemplo de divergência:</strong> a revista informa o envio de um brinde, mas a planilha tem apenas um desconto (ou o contrário).</div>
           </div>
         </li>
-        <li class="step" data-step-id="6">
+
+        <li class="step" data-step-id="v2-6">
           <span class="step__num">6</span>
           <div class="step__body">
             <label class="check-label">
               <input type="checkbox" />
               <span>Registrar as divergências</span>
             </label>
-            <ul>
-              <li>Para as divergências encontradas, crie uma planilha para a marca com as colunas:</li>
-            </ul>
+            <p>Crie uma planilha de divergências para a marca, com as colunas:</p>
             <dl class="fields">
-              <dt>CV</dt><dd>Código do produto (código de venda)</dd>
-              <dt>Descrição</dt><dd>Descrição do produto</dd>
-              <dt>Obs</dt><dd>Qual a divergência identificada</dd>
+              <dt>CV</dt><dd>Código de venda do produto.</dd>
+              <dt>Descrição</dt><dd>Descrição do produto.</dd>
+              <dt>Obs</dt><dd>Divergência encontrada.</dd>
             </dl>
           </div>
         </li>
@@ -181,9 +179,9 @@
           <span class="dir">Anterior</span>
           <span class="title">← Minha Consultoria</span>
         </a>
-        <a class="next" href="check-publicacao.html">
+        <a class="next" href="cadastro-plano-b.html">
           <span class="dir">Próximo</span>
-          <span class="title">Publicação de Promo →</span>
+          <span class="title">Plano B Promo Brinde →</span>
         </a>
       </nav>
     </div>
